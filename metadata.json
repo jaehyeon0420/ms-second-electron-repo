@@ -1,0 +1,7 @@
+{
+  "name": "DeepNexus Enterprise Solution",
+  "description": "A high-performance internal data integration browser solution featuring LLM-powered chat, meeting room reservation, email management, and reporting tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
